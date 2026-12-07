@@ -1,0 +1,25 @@
+#first{
+    background-color: rgb(240, 16, 165);
+    text-align: center;
+    text-shadow: 2px;
+}
+#sec{
+    background-color:rgb(58, 120, 192); 
+    text-align: center;
+}
+body{
+    background-color: antiquewhite;
+    margin: 20px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    margin-left: 20 px;
+    margin-right: 20px;
+    border: 30px;
+
+}
+#email{
+    text-align:right;
+}
+#no{
+    text-align: left;
+}
